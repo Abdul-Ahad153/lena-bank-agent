@@ -1,0 +1,17 @@
+# Secrets and local config
+.env
+lena_config.json
+
+# Runtime data (SQLite, uploads, generated PDFs)
+lena_data/
+*.log
+*.pid
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+.DS_Store
